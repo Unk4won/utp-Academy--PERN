@@ -1,0 +1,20 @@
+{
+  "name": "utp-academia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UTP Academia: React + Express sobre el esquema `academia` de PostgreSQL (BD2).",
+  "engines": { "node": ">=22" },
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "db:init": "npm run db:init -w server --",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm test -w server",
+    "verificar:reglas": "npm run verificar:reglas -w server",
+    "verificar:manual": "npm run verificar:manual -w server",
+    "manual": "node docs/manual/generar.mjs",
+    "lint": "npm run lint -w server && npm run lint -w client"
+  }
+}

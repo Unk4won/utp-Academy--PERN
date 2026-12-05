@@ -1,0 +1,3 @@
+94bac97b81475200b48b604207cece4181c9f23f5b7e546fa0242f61d988223c  01_esquema_datos.sql
+d67a2d1c3fc3bf1447a63568f17dec96e585d50c  02_objetos.sql
+168eccfe86b7beba932d7ecd3692fd25426c33bf82066175dc207224fb743da5  original/01_esquema_datos.sql
